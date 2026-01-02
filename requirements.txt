@@ -1,0 +1,2 @@
+# Project dependencies (using Python standard library only for Phase I)
+# No external dependencies required for the in-memory console todo app
